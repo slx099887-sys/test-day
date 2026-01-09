@@ -1,0 +1,24 @@
+.world {
+  margin-left: 10%;
+}
+.nav-link {
+  font-size: larger;
+}
+.nav-link:hover {
+  color: #007bff;
+  text-decoration: underline;
+  background-color: rgba(0, 123, 255, 0.1);
+  transition: all 0.3s ease;
+}
+#ae {
+  color: rgb(173, 181, 188);
+}
+.danger {
+  background-color: rgb(146, 6, 6) !important;
+}
+.read{background-color: rgb(203, 5, 5) !important; color: rgb(218, 1, 1); width: 300px;}
+h5{color:red !important;}
+#ship{margin-top:70%;}
+.card-image{height:40%;}
+.container-fluid{background: none;
+background: transparent;}
